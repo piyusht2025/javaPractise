@@ -1,0 +1,16 @@
+Servlet -
+    Creating Servlet and web.xml
+    GET and POST method
+    Request Dispatcher - calling a servlet from another servlet
+    HttpServleRequest , HttpServletResponse
+    SendRedirect
+    httpSession
+    ServletAnnotation Configuration
+
+JSP
+How JSP is translated in Servlet
+
+Directives
+Scriplets
+Expressions
+Declaration
